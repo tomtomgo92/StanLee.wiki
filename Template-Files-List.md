@@ -1,3 +1,5 @@
+From [WordPress codex](https://codex.wordpress.org/Theme_Development)
+
 Here is the list of the Theme files recognized by WordPress. Of course, your Theme can contain any other stylesheets, images, or files. Just keep in mind that the following have special meaning to WordPress -- see Template Hierarchy for more information.
 
 ## style.css
